@@ -1,6 +1,8 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
 ### DATE: 5/12/2026
+### NAME : UDHAYA S
+### REG  NO : 212225230287
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -46,7 +48,11 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-<img width="1183" height="631" alt="image" src="https://github.com/user-attachments/assets/4cdba065-34a3-478d-b7e4-298d4e416065" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5b5f40ad-2d99-4044-8798-d9260cddaa5b" /><br>
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a937b326-1acb-4228-8e18-b50ea55e7df4" />
+
+
 
 
 
